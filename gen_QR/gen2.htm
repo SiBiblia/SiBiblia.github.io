@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<!-- END OF NOT INCLUDED CODE IF NOT with_gstats -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GEN 2</title>
+<meta name="author" content="Jose Luis Quiroga">
+<link rel="stylesheet" href="./gen_qr.css">
+</head>
+<body>
+
+<div id="id_exam_content" class="exam_content">
+
+	<input id="qr_text" type="text" value="https://TodaCarne.com" style="width:80%" /><br />
+	<div id="qrcode"></div>
+
+</div>
+
+<!-- script type="text/javascript" src="../code/qrcode.js"></script -->
+<!-- script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script -->
+
+<script type="module">
+import * as mod_gqr from './gen_qr2.js';
+window.onload = function() {
+	mod_gqr.start_gen_qr();
+}
+</script>
+
+</body>
+</html>
+
+
