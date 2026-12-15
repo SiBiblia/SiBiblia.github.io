@@ -32,6 +32,16 @@
 	src: url(../fonts/SiBibliaIcons.ttf);
 }
 
+@font-face {
+	font-family: Cinzel_font;
+	src: url(../fonts/Cinzel.ttf);
+}
+
+@font-face {
+	font-family: Chicle_font;
+	src: url(../fonts/Chicle-Regular.ttf);
+}
+
 .has_icons {
 	font-family: tc_icons_font;
 	font-size: 1.2em;
@@ -195,6 +205,39 @@ body {
 
 	grid-column: 2;
 	grid-row: 1;	
+}
+
+.barra_sibiblia {
+	font-family: Chicle_font;
+	font-size: 7vw;
+	font-style: normal;
+	font-variant: normal;
+	text-align: center;
+	letter-spacing: 0.05em;
+	border-radius: 0.2em;
+	width: 100%;
+	height: auto;
+	display: block;
+	align-items: center;
+	justify-content: center;
+	color: #FFFF00;
+	background-color: #000000;
+	//border: 1vw solid #ffffff;
+}
+
+.barra_sibiblia_f2 {
+	color: #3c94ff;
+	//align-items: bottom;
+}
+
+.barra_sibiblia_f3 {
+	color: #ffffff;
+	//align-items: bottom;
+}
+
+.barra_sibiblia_f4 {
+	color: #ff0000;
+	//align-items: bottom;
 }
 
 .end_of_content {
@@ -775,6 +818,41 @@ a.exam_ref:hover {
 	background-color: #aa5500;
 }
 
+.copyright_item {
+	font-size: 0.3em;
+	overflow-y: auto;
+	margin-top: 0.2em;
+	margin-bottom: 0.2em;
+	grid-column-start: 1;
+	grid-column-end: -1;
+	grid-row: auto;
+	border: 0.2vw solid #550000;
+	background-color: #000000;
+}
+
+a.in_footer {
+	font-size: 1vh;
+	color: #ffffff;
+	background-color: #000000;
+	text-decoration: none;
+}
+
+a.in_footer:visited {
+	font-size: 1vh;
+	color: #ffffff;
+	background-color: #000000;
+	text-decoration: none;
+}
+
+a.ref_joseluisquiroga {
+	font-size: 1.8vh;
+	font-family: Cinzel_font;
+}
+
+a.ref_joseluisquiroga:visited {
+	font-size: 1.8vh;
+	font-family: Cinzel_font;
+}
 
 /*
 	align-content: center center;
