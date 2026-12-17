@@ -134,7 +134,7 @@ body {
 @media screen and (max-width: 600px) {
 	.big_title{
 		font-size: 300%;
-		text-align: center;  
+		text-align: center;
 	}
 }
 
@@ -209,7 +209,7 @@ body {
 
 .barra_sibiblia {
 	font-family: Chicle_font;
-	font-size: 11vh;
+	font-size: 10vh;
 	font-style: normal;
 	font-variant: normal;
 	text-align: center;
@@ -223,6 +223,12 @@ body {
 	color: #FFFF00;
 	background-color: #000000;
 	//border: 1vw solid #ffffff;
+}
+
+@media (orientation:landscape) {
+	.barra_sibiblia{
+		font-size: 15vh;
+	}
 }
 
 .barra_sibiblia_f2 {
